@@ -106,14 +106,14 @@ Additional applied projects: **[ChurnIQ](https://github.com/roysarvesh/ChurnIQ-C
 <!-- REPO_TABLE_START -->
 | Repository | Primary Language | Summary | Updated |
 | :--- | :--- | :--- | :--- |
-| [`sarvesh-portfolio`](https://github.com/roysarvesh/sarvesh-portfolio) | `TypeScript` | Interactive Systems & Creative-Coding Portfolio of Sarvesh Kumar Roy — Agentic AI, Celonis Process Mining,... | Dec 17, 2026 |
-| [`SolvoGrid`](https://github.com/roysarvesh/SolvoGrid) | `Python` | Public repository on GitHub. | Dec 17, 2026 |
-| [`Weather-Data-Analysis`](https://github.com/roysarvesh/Weather-Data-Analysis) | `Python` | Public repository on GitHub. | Dec 16, 2026 |
-| [`VisionX-Real-Time-Multi-Object`](https://github.com/roysarvesh/VisionX-Real-Time-Multi-Object) | `Python` | Public repository on GitHub. | Dec 16, 2026 |
-| [`TransitSplit`](https://github.com/roysarvesh/TransitSplit) | `Python` | Public repository on GitHub. | Dec 16, 2026 |
-| [`Task-Scheduler`](https://github.com/roysarvesh/Task-Scheduler) | `Python` | Public repository on GitHub. | Dec 16, 2026 |
-| [`Speech-to-Image-Live-Conversion-using-Deep-Learning`](https://github.com/roysarvesh/Speech-to-Image-Live-Conversion-using-Deep-Learning) | `Jupyter Notebook` | The objective of this project is to develop a deep learning model that can convert spoken descriptions into... | Dec 16, 2026 |
-| [`SentinelIQ-AI-Powered-Customer-Intelligence-Engine`](https://github.com/roysarvesh/SentinelIQ-AI-Powered-Customer-Intelligence-Engine) | `Python` | Public repository on GitHub. | Dec 16, 2026 |
+| [`KarinVox`](https://github.com/roysarvesh/KarinVox) | `Python` | 100% offline, zero-telemetry, cross-platform AI screen-and-voice agent (macOS, Windows, Linux X11/Wayland) | Dec 21, 2026 |
+| [`ProofSnap`](https://github.com/roysarvesh/ProofSnap) | `TypeScript` | I | Dec 21, 2026 |
+| [`sarvesh-portfolio`](https://github.com/roysarvesh/sarvesh-portfolio) | `TypeScript` | Interactive Systems & Creative-Coding Portfolio of Sarvesh Kumar Roy — Agentic AI, Celonis Process Mining,... | Dec 18, 2026 |
+| [`agent-skills`](https://github.com/roysarvesh/agent-skills) | `Python` | Unified repository of production-ready Agent Skills (SKILL.md) under .agents/skills/ | Dec 17, 2026 |
+| [`Klangfeld`](https://github.com/roysarvesh/Klangfeld) | `Python` | Linux voice dictation daemon & UI (Ubuntu 22.04+, Wayland & X11) — expanded port of Voxa with offline whisp... | Dec 17, 2026 |
+| [`AI-Driven-Biodiversity-Monitoring-and-Species-Classification-System-`](https://github.com/roysarvesh/AI-Driven-Biodiversity-Monitoring-and-Species-Classification-System-) | `Python` | Streamlit and TensorFlow/Keras MobileNetV2 species classification app aligned with SDG 15. | Dec 17, 2026 |
+| [`STUDENT-RESULT-ANALYSIS--USING-POWERBI`](https://github.com/roysarvesh/STUDENT-RESULT-ANALYSIS--USING-POWERBI) | `Python` | Power BI student result analytics dashboard (STUDENT RESULT ANALYSIS.pbix) built from results.csv. | Dec 17, 2026 |
+| [`SMS-Spam-Detection-System-Using-NLP`](https://github.com/roysarvesh/SMS-Spam-Detection-System-Using-NLP) | `Jupyter Notebook` | Streamlit and scikit-learn TF-IDF SMS spam classifier (app.py) with NLTK preprocessing and serialized model... | Dec 17, 2026 |
 <!-- REPO_TABLE_END -->
 
 > Automatically refreshed via [`.github/workflows/update-recent-repos.yml`](./.github/workflows/update-recent-repos.yml).
