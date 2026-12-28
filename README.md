@@ -106,9 +106,9 @@ Additional applied projects: **[ChurnIQ](https://github.com/roysarvesh/ChurnIQ-C
 <!-- REPO_TABLE_START -->
 | Repository | Primary Language | Summary | Updated |
 | :--- | :--- | :--- | :--- |
+| [`ProofSnap`](https://github.com/roysarvesh/ProofSnap) | `TypeScript` | I | Dec 25, 2026 |
+| [`sarvesh-portfolio`](https://github.com/roysarvesh/sarvesh-portfolio) | `TypeScript` | Interactive Systems & Creative-Coding Portfolio of Sarvesh Kumar Roy — Agentic AI, Celonis Process Mining,... | Dec 21, 2026 |
 | [`KarinVox`](https://github.com/roysarvesh/KarinVox) | `Python` | 100% offline, zero-telemetry, cross-platform AI screen-and-voice agent (macOS, Windows, Linux X11/Wayland) | Dec 21, 2026 |
-| [`ProofSnap`](https://github.com/roysarvesh/ProofSnap) | `TypeScript` | I | Dec 21, 2026 |
-| [`sarvesh-portfolio`](https://github.com/roysarvesh/sarvesh-portfolio) | `TypeScript` | Interactive Systems & Creative-Coding Portfolio of Sarvesh Kumar Roy — Agentic AI, Celonis Process Mining,... | Dec 18, 2026 |
 | [`agent-skills`](https://github.com/roysarvesh/agent-skills) | `Python` | Unified repository of production-ready Agent Skills (SKILL.md) under .agents/skills/ | Dec 17, 2026 |
 | [`Klangfeld`](https://github.com/roysarvesh/Klangfeld) | `Python` | Linux voice dictation daemon & UI (Ubuntu 22.04+, Wayland & X11) — expanded port of Voxa with offline whisp... | Dec 17, 2026 |
 | [`AI-Driven-Biodiversity-Monitoring-and-Species-Classification-System-`](https://github.com/roysarvesh/AI-Driven-Biodiversity-Monitoring-and-Species-Classification-System-) | `Python` | Streamlit and TensorFlow/Keras MobileNetV2 species classification app aligned with SDG 15. | Dec 17, 2026 |
